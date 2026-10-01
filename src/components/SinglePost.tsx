@@ -16,6 +16,7 @@ import {
 import postsSummaryData from '../data/posts_summary.json';
 import categoriesData from '../data/categories.json';
 import { PostDetail, PostSummary, Category } from '../types';
+import { normalizeImagePath, handlePostImageError } from '../utils/imageHelper';
 
 interface SinglePostProps {
   slug: string;
@@ -313,20 +314,16 @@ export const SinglePost: React.FC<SinglePostProps> = ({ slug, navigate }) => {
       </div>
 
       {/* Featured Banner Image */}
-      {post.featuredImage && (
-        <div className="max-w-4xl mx-auto px-4 sm:px-6 mb-10">
-          <div className="rounded-2xl overflow-hidden shadow-xs border border-slate-200 aspect-video max-h-[460px] bg-slate-100">
-            <img
-              src={post.featuredImage}
-              alt={post.title}
-              className="w-full h-full object-cover"
-              onError={(e) => {
-                (e.target as HTMLImageElement).style.display = 'none';
-              }}
-            />
-          </div>
+      <div className="max-w-4xl mx-auto px-4 sm:px-6 mb-10">
+        <div className="rounded-2xl overflow-hidden shadow-xs border border-slate-200 aspect-video max-h-[460px] bg-slate-100">
+          <img
+            src={normalizeImagePath(post.featuredImage) || '/assets/covers/study-prep.svg'}
+            alt={post.title}
+            className="w-full h-full object-cover"
+            onError={(e) => handlePostImageError(e, post)}
+          />
         </div>
-      )}
+      </div>
 
       {/* Main Article Body */}
       <div className="max-w-4xl mx-auto px-4 sm:px-6">

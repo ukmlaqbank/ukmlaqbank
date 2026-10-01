@@ -21,6 +21,7 @@ import { SUBSCRIPTION_PLANS } from '../data/plans';
 import { FAQS_DATA } from '../data/faqs';
 import postsSummaryData from '../data/posts_summary.json';
 import { PostSummary } from '../types';
+import { normalizeImagePath, handlePostImageError } from '../utils/imageHelper';
 
 interface HomePageProps {
   navigate: (path: string) => void;
@@ -484,12 +485,11 @@ export const HomePage: React.FC<HomePageProps> = ({ navigate }) => {
                 <div>
                   <div className="aspect-video bg-slate-100 overflow-hidden">
                     <img
-                      src={post.featuredImage || '/ukmla-logo-1.png'}
+                      src={normalizeImagePath(post.featuredImage)}
                       alt={post.title}
                       className="w-full h-full object-cover group-hover:scale-104 transition-transform duration-300"
-                      onError={(e) => {
-                        (e.target as HTMLImageElement).src = '/ukmla-logo-1.png';
-                      }}
+                      onError={(e) => handlePostImageError(e, post)}
+                      loading="lazy"
                     />
                   </div>
                   <div className="p-6 space-y-2">

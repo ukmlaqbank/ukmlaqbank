@@ -3,6 +3,7 @@ import { Search, Calendar, ArrowRight, BookOpen, Clock, Tag, X, ChevronLeft, Che
 import postsSummaryData from '../data/posts_summary.json';
 import categoriesData from '../data/categories.json';
 import { PostSummary, Category } from '../types';
+import { normalizeImagePath, handlePostImageError } from '../utils/imageHelper';
 
 interface BlogArchiveProps {
   navigate: (path: string) => void;
@@ -201,12 +202,11 @@ export const BlogArchive: React.FC<BlogArchiveProps> = ({ navigate }) => {
                     {/* Thumbnail */}
                     <div className="aspect-video bg-slate-100 overflow-hidden relative">
                       <img
-                        src={post.featuredImage || '/ukmla-logo-1.png'}
+                        src={normalizeImagePath(post.featuredImage)}
                         alt={post.title}
                         className="w-full h-full object-cover group-hover:scale-103 transition-transform duration-300"
-                        onError={(e) => {
-                          (e.target as HTMLImageElement).src = '/ukmla-logo-1.png';
-                        }}
+                        onError={(e) => handlePostImageError(e, post)}
+                        loading="lazy"
                       />
                       <div className="absolute top-3 left-3">
                         <span className="px-2.5 py-1 rounded-md text-[11px] font-bold bg-[#021e40]/90 text-white backdrop-blur-xs">

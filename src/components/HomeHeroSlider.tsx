@@ -13,7 +13,7 @@ export const HomeHeroSlider: React.FC<HomeHeroSliderProps> = ({ navigate }) => {
       title: 'Best UKMLA Question Bank',
       subtitle: 'Pass Your Exam with Confidence',
       description: 'Your premier study resource designed specifically for UK medical students and International Medical Graduates (IMGs) aiming to pass the UKMLA AKT & PLAB on the first attempt.',
-      bg: 'https://ukmlaquestionbank.com/wp-content/uploads/2025/05/UKMLA-Exam-Questions-1.jpg',
+      bg: '/wp-content/uploads/2025/02/Doctor-1024x559.png',
       badge: '100% GMC Blueprint Aligned',
       ctaText: 'Start Practicing Today',
       ctaLink: '/subscription/'
@@ -22,7 +22,7 @@ export const HomeHeroSlider: React.FC<HomeHeroSliderProps> = ({ navigate }) => {
       title: 'Master the UKMLA AKT Exam',
       subtitle: '5,000+ Expert Clinical Questions',
       description: 'Comprehensive single best answer (SBA) scenarios with in-depth NICE guideline explanations, realistic timed mock exams, and personalized performance heatmaps.',
-      bg: 'https://ukmlaquestionbank.com/wp-content/uploads/2025/05/UKMLA-Exam-Questions-2.jpg',
+      bg: '/wp-content/uploads/2025/06/Medical-student-diligently-preparing-for-the-UKMLA-AKT-exam-with-books-and-a-laptop.png',
       badge: 'Updated for 2025-2026 GMC Guidelines',
       ctaText: 'Explore Subscription Plans',
       ctaLink: '/subscription/'
