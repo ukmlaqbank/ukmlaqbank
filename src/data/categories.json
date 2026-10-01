@@ -1,0 +1,1172 @@
+[
+  {
+    "id": 107,
+    "count": 11,
+    "description": "Guidance on post-UKMLA steps for UK graduates and International Medical Graduates (IMGs), including Foundation Programme applications, visa processes, and navigating career transitions.",
+    "link": "https://ukmlaquestionbank.com/career-pathways-img-support/",
+    "name": "Career Pathways &amp; IMG Support",
+    "slug": "career-pathways-img-support",
+    "taxonomy": "category",
+    "parent": 0,
+    "meta": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://ukmlaquestionbank.com/wp-json/wp/v2/categories/107",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://ukmlaquestionbank.com/wp-json/wp/v2/categories"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://ukmlaquestionbank.com/wp-json/wp/v2/taxonomies/category"
+        }
+      ],
+      "wp:post_type": [
+        {
+          "href": "https://ukmlaquestionbank.com/wp-json/wp/v2/posts?categories=107"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 124,
+    "count": 4,
+    "description": "A vast library of articles covering core internal medicine specialties. From Cardiology and Respiratory to Gastroenterology and Neurology, this category breaks down complex conditions, management plans, and NICE guidelines specifically for the UKMLA.",
+    "link": "https://ukmlaquestionbank.com/clinical-medicine/",
+    "name": "Clinical Medicine",
+    "slug": "clinical-medicine",
+    "taxonomy": "category",
+    "parent": 0,
+    "meta": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://ukmlaquestionbank.com/wp-json/wp/v2/categories/124",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://ukmlaquestionbank.com/wp-json/wp/v2/categories"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://ukmlaquestionbank.com/wp-json/wp/v2/taxonomies/category"
+        }
+      ],
+      "wp:post_type": [
+        {
+          "href": "https://ukmlaquestionbank.com/wp-json/wp/v2/posts?categories=124"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 127,
+    "count": 1,
+    "description": "A dedicated hub for the essential clinical specialties. This category covers high-yield revision topics for the UKMLA in Dermatology, Ophthalmology, ENT (Ear, Nose &amp; Throat), and Oncology, focusing on diagnosis and management in primary and secondary care.",
+    "link": "https://ukmlaquestionbank.com/clinical-specialties/",
+    "name": "Clinical Specialties",
+    "slug": "clinical-specialties",
+    "taxonomy": "category",
+    "parent": 0,
+    "meta": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://ukmlaquestionbank.com/wp-json/wp/v2/categories/127",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://ukmlaquestionbank.com/wp-json/wp/v2/categories"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://ukmlaquestionbank.com/wp-json/wp/v2/taxonomies/category"
+        }
+      ],
+      "wp:post_type": [
+        {
+          "href": "https://ukmlaquestionbank.com/wp-json/wp/v2/posts?categories=127"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 128,
+    "count": 1,
+    "description": "A complete revision guide for Clinical Surgery. This category covers pre-operative and post-operative care, trauma management, and key surgical specialties like Orthopaedics, Urology, and General Surgery for the UKMLA.",
+    "link": "https://ukmlaquestionbank.com/clinical-surgery/",
+    "name": "Clinical Surgery",
+    "slug": "clinical-surgery",
+    "taxonomy": "category",
+    "parent": 0,
+    "meta": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://ukmlaquestionbank.com/wp-json/wp/v2/categories/128",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://ukmlaquestionbank.com/wp-json/wp/v2/categories"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://ukmlaquestionbank.com/wp-json/wp/v2/taxonomies/category"
+        }
+      ],
+      "wp:post_type": [
+        {
+          "href": "https://ukmlaquestionbank.com/wp-json/wp/v2/posts?categories=128"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 109,
+    "count": 14,
+    "description": "Master the UKMLA's practical component with our in-depth guides to CPSA Skills &amp; Scenarios. This category provides detailed breakdowns of essential clinical skills, example patient scenarios, and proven strategies to help you excel in your OSCE stations.",
+    "link": "https://ukmlaquestionbank.com/cpsa-skills-scenarios/",
+    "name": "CPSA Skills &amp; Scenarios",
+    "slug": "cpsa-skills-scenarios",
+    "taxonomy": "category",
+    "parent": 0,
+    "meta": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://ukmlaquestionbank.com/wp-json/wp/v2/categories/109",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://ukmlaquestionbank.com/wp-json/wp/v2/categories"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://ukmlaquestionbank.com/wp-json/wp/v2/taxonomies/category"
+        }
+      ],
+      "wp:post_type": [
+        {
+          "href": "https://ukmlaquestionbank.com/wp-json/wp/v2/posts?categories=109"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 129,
+    "count": 1,
+    "description": "The essential hub for Emergency Medicine and Acute Care. This category focuses on the ABCDE approach, resuscitation, sepsis management, and the immediate assessment of acutely unwell patients in an A&amp;E setting.",
+    "link": "https://ukmlaquestionbank.com/emergency-medicine-acute-care/",
+    "name": "Emergency Medicine &amp; Acute Care",
+    "slug": "emergency-medicine-acute-care",
+    "taxonomy": "category",
+    "parent": 0,
+    "meta": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://ukmlaquestionbank.com/wp-json/wp/v2/categories/129",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://ukmlaquestionbank.com/wp-json/wp/v2/categories"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://ukmlaquestionbank.com/wp-json/wp/v2/taxonomies/category"
+        }
+      ],
+      "wp:post_type": [
+        {
+          "href": "https://ukmlaquestionbank.com/wp-json/wp/v2/posts?categories=129"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 104,
+    "count": 4,
+    "description": "Gain clarity on how the UKMLA relates to other significant medical licensing exams, particularly the PLAB. This category provides comprehensive comparisons, highlighting similarities, differences, and the evolutionary changes in GMC registration requirements for medical professionals in the UK.",
+    "link": "https://ukmlaquestionbank.com/exam-comparisons/",
+    "name": "Exam Comparisons",
+    "slug": "exam-comparisons",
+    "taxonomy": "category",
+    "parent": 0,
+    "meta": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://ukmlaquestionbank.com/wp-json/wp/v2/categories/104",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://ukmlaquestionbank.com/wp-json/wp/v2/categories"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://ukmlaquestionbank.com/wp-json/wp/v2/taxonomies/category"
+        }
+      ],
+      "wp:post_type": [
+        {
+          "href": "https://ukmlaquestionbank.com/wp-json/wp/v2/posts?categories=104"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 101,
+    "count": 3,
+    "description": "All the essential practical information you need regarding the UKMLA exam can be found here. This includes details on eligibility criteria, application processes, important dates, registration fees, and other administrative aspects to ensure you're well-prepared for the logistical side of the assessment.",
+    "link": "https://ukmlaquestionbank.com/exam-logistics/",
+    "name": "Exam Logistics",
+    "slug": "exam-logistics",
+    "taxonomy": "category",
+    "parent": 0,
+    "meta": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://ukmlaquestionbank.com/wp-json/wp/v2/categories/101",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://ukmlaquestionbank.com/wp-json/wp/v2/categories"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://ukmlaquestionbank.com/wp-json/wp/v2/taxonomies/category"
+        }
+      ],
+      "wp:post_type": [
+        {
+          "href": "https://ukmlaquestionbank.com/wp-json/wp/v2/posts?categories=101"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 98,
+    "count": 44,
+    "description": "Your central hub for building a successful UKMLA study plan. This category provides comprehensive guides on how to approach your revision, breakdowns of the official UKMLA syllabus, key topics to focus on, and advice for effectively using practice questions to ensure you are fully prepared.",
+    "link": "https://ukmlaquestionbank.com/exam-preparation/",
+    "name": "Exam Preparation",
+    "slug": "exam-preparation",
+    "taxonomy": "category",
+    "parent": 0,
+    "meta": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://ukmlaquestionbank.com/wp-json/wp/v2/categories/98",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://ukmlaquestionbank.com/wp-json/wp/v2/categories"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://ukmlaquestionbank.com/wp-json/wp/v2/taxonomies/category"
+        }
+      ],
+      "wp:post_type": [
+        {
+          "href": "https://ukmlaquestionbank.com/wp-json/wp/v2/posts?categories=98"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 96,
+    "count": 3,
+    "description": "Everything you need to know after you've completed the exam. This category provides essential guidance on when to expect your UKMLA results, how to interpret your score report, understanding the pass mark, and the crucial next steps in your medical career journey.",
+    "link": "https://ukmlaquestionbank.com/exam-result/",
+    "name": "Exam Result",
+    "slug": "exam-result",
+    "taxonomy": "category",
+    "parent": 0,
+    "meta": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://ukmlaquestionbank.com/wp-json/wp/v2/categories/96",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://ukmlaquestionbank.com/wp-json/wp/v2/categories"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://ukmlaquestionbank.com/wp-json/wp/v2/taxonomies/category"
+        }
+      ],
+      "wp:post_type": [
+        {
+          "href": "https://ukmlaquestionbank.com/wp-json/wp/v2/posts?categories=96"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 103,
+    "count": 8,
+    "description": "Unlock the secrets to excelling in the UKMLA. This category offers targeted tips, common pitfalls to avoid, and strategies for improving your performance, score, and overall confidence on exam day. It's designed to guide you towards achieving your best possible outcome.",
+    "link": "https://ukmlaquestionbank.com/exam-success-improvement/",
+    "name": "Exam Success &amp; Improvement",
+    "slug": "exam-success-improvement",
+    "taxonomy": "category",
+    "parent": 0,
+    "meta": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://ukmlaquestionbank.com/wp-json/wp/v2/categories/103",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://ukmlaquestionbank.com/wp-json/wp/v2/categories"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://ukmlaquestionbank.com/wp-json/wp/v2/taxonomies/category"
+        }
+      ],
+      "wp:post_type": [
+        {
+          "href": "https://ukmlaquestionbank.com/wp-json/wp/v2/posts?categories=103"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 108,
+    "count": 4,
+    "description": "Description: Exploring the evolving landscape of medical licensing, including the impact of AI on exam questions and potential future developments beyond the current UKMLA.",
+    "link": "https://ukmlaquestionbank.com/future-medical-assessment/",
+    "name": "Future of Medical Assessment",
+    "slug": "future-medical-assessment",
+    "taxonomy": "category",
+    "parent": 0,
+    "meta": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://ukmlaquestionbank.com/wp-json/wp/v2/categories/108",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://ukmlaquestionbank.com/wp-json/wp/v2/categories"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://ukmlaquestionbank.com/wp-json/wp/v2/taxonomies/category"
+        }
+      ],
+      "wp:post_type": [
+        {
+          "href": "https://ukmlaquestionbank.com/wp-json/wp/v2/posts?categories=108"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 112,
+    "count": 10,
+    "description": "A dedicated hub for clear, systematic guides on interpreting common clinical investigations—a high-yield area for the UKMLA. Each article breaks down a complex topic, from ECGs and chest x-rays to blood tests, into a simple and memorable process.",
+    "link": "https://ukmlaquestionbank.com/interpreting-investigations/",
+    "name": "Interpreting Investigations",
+    "slug": "interpreting-investigations",
+    "taxonomy": "category",
+    "parent": 0,
+    "meta": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://ukmlaquestionbank.com/wp-json/wp/v2/categories/112",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://ukmlaquestionbank.com/wp-json/wp/v2/categories"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://ukmlaquestionbank.com/wp-json/wp/v2/taxonomies/category"
+        }
+      ],
+      "wp:post_type": [
+        {
+          "href": "https://ukmlaquestionbank.com/wp-json/wp/v2/posts?categories=112"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 111,
+    "count": 5,
+    "description": "This category focuses on the essential, day-to-day practical skills required for a Foundation Year (FY1) doctor in the NHS. It covers core professional duties such as prescribing, documentation, and navigating on-call shifts, bridging the gap between medical school theory and real-world practice.",
+    "link": "https://ukmlaquestionbank.com/junior-doctor-fy1-skills/",
+    "name": "Junior Doctor &amp; FY1 Skills",
+    "slug": "junior-doctor-fy1-skills",
+    "taxonomy": "category",
+    "parent": 0,
+    "meta": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://ukmlaquestionbank.com/wp-json/wp/v2/categories/111",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://ukmlaquestionbank.com/wp-json/wp/v2/categories"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://ukmlaquestionbank.com/wp-json/wp/v2/taxonomies/category"
+        }
+      ],
+      "wp:post_type": [
+        {
+          "href": "https://ukmlaquestionbank.com/wp-json/wp/v2/posts?categories=111"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 123,
+    "count": 1,
+    "description": "A dedicated hub for navigating the complex landscape of medical ethics and legal frameworks in the UK. This category covers high-yield topics for the UKMLA, including GMC Good Medical Practice guidelines, consent, capacity, confidentiality, and end-of-life care.",
+    "link": "https://ukmlaquestionbank.com/medical-ethics-and-law/",
+    "name": "Medical Ethics and law",
+    "slug": "medical-ethics-and-law",
+    "taxonomy": "category",
+    "parent": 0,
+    "meta": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://ukmlaquestionbank.com/wp-json/wp/v2/categories/123",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://ukmlaquestionbank.com/wp-json/wp/v2/categories"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://ukmlaquestionbank.com/wp-json/wp/v2/taxonomies/category"
+        }
+      ],
+      "wp:post_type": [
+        {
+          "href": "https://ukmlaquestionbank.com/wp-json/wp/v2/posts?categories=123"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 130,
+    "count": 1,
+    "description": "A complete revision hub for Obstetrics &amp; Gynaecology (O&amp;G). This category covers high-yield topics including antenatal care, labour management, reproductive health, and contraception guidelines for the UKMLA.",
+    "link": "https://ukmlaquestionbank.com/obstetrics-gynaecology/",
+    "name": "Obstetrics &amp; Gynaecology",
+    "slug": "obstetrics-gynaecology",
+    "taxonomy": "category",
+    "parent": 0,
+    "meta": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://ukmlaquestionbank.com/wp-json/wp/v2/categories/130",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://ukmlaquestionbank.com/wp-json/wp/v2/categories"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://ukmlaquestionbank.com/wp-json/wp/v2/taxonomies/category"
+        }
+      ],
+      "wp:post_type": [
+        {
+          "href": "https://ukmlaquestionbank.com/wp-json/wp/v2/posts?categories=130"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 126,
+    "count": 1,
+    "description": "A complete revision guide for Paediatrics. This category covers the care of infants, children, and young people, including high-yield topics on developmental milestones, neonatology, immunization schedules, and safeguarding protocols for the UKMLA.",
+    "link": "https://ukmlaquestionbank.com/paediatrics/",
+    "name": "Paediatrics",
+    "slug": "paediatrics",
+    "taxonomy": "category",
+    "parent": 0,
+    "meta": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://ukmlaquestionbank.com/wp-json/wp/v2/categories/126",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://ukmlaquestionbank.com/wp-json/wp/v2/categories"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://ukmlaquestionbank.com/wp-json/wp/v2/taxonomies/category"
+        }
+      ],
+      "wp:post_type": [
+        {
+          "href": "https://ukmlaquestionbank.com/wp-json/wp/v2/posts?categories=126"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 125,
+    "count": 1,
+    "description": "A comprehensive resource for Psychiatry and Mental Health. This category covers the assessment, diagnosis, and management of psychiatric disorders, including high-yield guides on psychopharmacology and the UK Mental Health Act for the UKMLA.",
+    "link": "https://ukmlaquestionbank.com/psychiatry-mental-health/",
+    "name": "Psychiatry &amp; Mental Health",
+    "slug": "psychiatry-mental-health",
+    "taxonomy": "category",
+    "parent": 0,
+    "meta": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://ukmlaquestionbank.com/wp-json/wp/v2/categories/125",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://ukmlaquestionbank.com/wp-json/wp/v2/categories"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://ukmlaquestionbank.com/wp-json/wp/v2/taxonomies/category"
+        }
+      ],
+      "wp:post_type": [
+        {
+          "href": "https://ukmlaquestionbank.com/wp-json/wp/v2/posts?categories=125"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 102,
+    "count": 5,
+    "description": "This category is dedicated to maximizing the utility of UKMLA question banks and Multiple Choice Questions (MCQs). Learn how question banks serve as indispensable tools for practice, self-assessment, and identifying areas for improvement, ultimately boosting your readiness for the actual exam.",
+    "link": "https://ukmlaquestionbank.com/question-bank-insights/",
+    "name": "Question Bank Insights",
+    "slug": "question-bank-insights",
+    "taxonomy": "category",
+    "parent": 0,
+    "meta": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://ukmlaquestionbank.com/wp-json/wp/v2/categories/102",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://ukmlaquestionbank.com/wp-json/wp/v2/categories"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://ukmlaquestionbank.com/wp-json/wp/v2/taxonomies/category"
+        }
+      ],
+      "wp:post_type": [
+        {
+          "href": "https://ukmlaquestionbank.com/wp-json/wp/v2/posts?categories=102"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 106,
+    "count": 8,
+    "description": "Practical advice and resources for managing exam anxiety, preventing burnout, studying with learning differences, and maintaining mental health while preparing for the UKMLA.",
+    "link": "https://ukmlaquestionbank.com/student-wellbeing-support/",
+    "name": "Student Wellbeing &amp; Support",
+    "slug": "student-wellbeing-support",
+    "taxonomy": "category",
+    "parent": 0,
+    "meta": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://ukmlaquestionbank.com/wp-json/wp/v2/categories/106",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://ukmlaquestionbank.com/wp-json/wp/v2/categories"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://ukmlaquestionbank.com/wp-json/wp/v2/taxonomies/category"
+        }
+      ],
+      "wp:post_type": [
+        {
+          "href": "https://ukmlaquestionbank.com/wp-json/wp/v2/posts?categories=106"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 100,
+    "count": 13,
+    "description": "Dive into effective methods and proven techniques to master your UKMLA preparation. This category offers practical advice on how to structure your study plan, optimize your learning, and utilize various resources to enhance your understanding and retention of key medical concepts.",
+    "link": "https://ukmlaquestionbank.com/study-strategies/",
+    "name": "Study Strategies",
+    "slug": "study-strategies",
+    "taxonomy": "category",
+    "parent": 0,
+    "meta": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://ukmlaquestionbank.com/wp-json/wp/v2/categories/100",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://ukmlaquestionbank.com/wp-json/wp/v2/categories"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://ukmlaquestionbank.com/wp-json/wp/v2/taxonomies/category"
+        }
+      ],
+      "wp:post_type": [
+        {
+          "href": "https://ukmlaquestionbank.com/wp-json/wp/v2/posts?categories=100"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 121,
+    "count": 1,
+    "description": "A comprehensive hub for the UK Foundation Programme (UKFP). This category provides step-by-step guides on the Oriel application process, the Specialised Foundation Programme (SFP), and essential career planning tips for your Foundation Years (FY1 &amp; FY2) in the NHS.",
+    "link": "https://ukmlaquestionbank.com/uk-foundation-programme-career/",
+    "name": "UK Foundation Programme &amp; Career",
+    "slug": "uk-foundation-programme-career",
+    "taxonomy": "category",
+    "parent": 0,
+    "meta": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://ukmlaquestionbank.com/wp-json/wp/v2/categories/121",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://ukmlaquestionbank.com/wp-json/wp/v2/categories"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://ukmlaquestionbank.com/wp-json/wp/v2/taxonomies/category"
+        }
+      ],
+      "wp:post_type": [
+        {
+          "href": "https://ukmlaquestionbank.com/wp-json/wp/v2/posts?categories=121"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 99,
+    "count": 10,
+    "description": "This category provides foundational knowledge about the UK Medical Licensing Assessment (UKMLA). Here, you'll find articles explaining what the UKMLA is, its importance, and how it impacts medical students and international medical graduates aspiring to practice in the UK. It's your starting point for understanding the core aspects of this crucial exam.",
+    "link": "https://ukmlaquestionbank.com/ukmla-basics/",
+    "name": "UKMLA Basics",
+    "slug": "ukmla-basics",
+    "taxonomy": "category",
+    "parent": 0,
+    "meta": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://ukmlaquestionbank.com/wp-json/wp/v2/categories/99",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://ukmlaquestionbank.com/wp-json/wp/v2/categories"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://ukmlaquestionbank.com/wp-json/wp/v2/taxonomies/category"
+        }
+      ],
+      "wp:post_type": [
+        {
+          "href": "https://ukmlaquestionbank.com/wp-json/wp/v2/posts?categories=99"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 110,
+    "count": 15,
+    "description": "Go beyond the basics with our UKMLA Clinical Deep Dives. This category features in-depth analysis of high-yield clinical topics, detailed breakdowns of common medical conditions, and advanced pathophysiology to strengthen your core knowledge for the exam.",
+    "link": "https://ukmlaquestionbank.com/ukmla-clinical-deep-dives/",
+    "name": "UKMLA Clinical Deep Dives",
+    "slug": "ukmla-clinical-deep-dives",
+    "taxonomy": "category",
+    "parent": 0,
+    "meta": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://ukmlaquestionbank.com/wp-json/wp/v2/categories/110",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://ukmlaquestionbank.com/wp-json/wp/v2/categories"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://ukmlaquestionbank.com/wp-json/wp/v2/taxonomies/category"
+        }
+      ],
+      "wp:post_type": [
+        {
+          "href": "https://ukmlaquestionbank.com/wp-json/wp/v2/posts?categories=110"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 105,
+    "count": 3,
+    "description": "Honest reviews and guides to the best UKMLA question banks, books, online courses, apps, and other study materials to help you choose the right tools for your preparation.",
+    "link": "https://ukmlaquestionbank.com/ukmla-resources-reviews/",
+    "name": "UKMLA Resources &amp; Reviews",
+    "slug": "ukmla-resources-reviews",
+    "taxonomy": "category",
+    "parent": 0,
+    "meta": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://ukmlaquestionbank.com/wp-json/wp/v2/categories/105",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://ukmlaquestionbank.com/wp-json/wp/v2/categories"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://ukmlaquestionbank.com/wp-json/wp/v2/taxonomies/category"
+        }
+      ],
+      "wp:post_type": [
+        {
+          "href": "https://ukmlaquestionbank.com/wp-json/wp/v2/posts?categories=105"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 1,
+    "count": 1,
+    "description": "",
+    "link": "https://ukmlaquestionbank.com/uncategorized/",
+    "name": "Uncategorized",
+    "slug": "uncategorized",
+    "taxonomy": "category",
+    "parent": 0,
+    "meta": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://ukmlaquestionbank.com/wp-json/wp/v2/categories/1",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://ukmlaquestionbank.com/wp-json/wp/v2/categories"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://ukmlaquestionbank.com/wp-json/wp/v2/taxonomies/category"
+        }
+      ],
+      "wp:post_type": [
+        {
+          "href": "https://ukmlaquestionbank.com/wp-json/wp/v2/posts?categories=1"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  }
+]

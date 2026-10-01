@@ -1,0 +1,332 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Poppins', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --color-navy: #021e40;
+  --color-navy-dark: #01142b;
+  --color-teal: #28897d;
+  --color-teal-dark: #206f65;
+  --color-teal-light: #3ac2b8;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  color: #1e293b;
+  background-color: #ffffff;
+}
+
+/* Custom article content formatting when rendering blog posts */
+.article-content {
+  color: #334155;
+  font-size: 1.0625rem;
+  line-height: 1.8;
+}
+
+.article-content h2 {
+  font-size: 1.625rem;
+  font-weight: 700;
+  color: #021e40;
+  margin-top: 2.25rem;
+  margin-bottom: 1rem;
+  line-height: 1.35;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.article-content h3 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #0a2540;
+  margin-top: 1.75rem;
+  margin-bottom: 0.75rem;
+}
+
+.article-content p {
+  margin-bottom: 1.25rem;
+}
+
+.article-content ul, .article-content ol {
+  margin-bottom: 1.25rem;
+  padding-left: 1.5rem;
+}
+
+.article-content ul {
+  list-style-type: disc;
+}
+
+.article-content ol {
+  list-style-type: decimal;
+}
+
+.article-content li {
+  margin-bottom: 0.5rem;
+}
+
+.article-content table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1.5rem 0;
+  font-size: 0.9375rem;
+  background-color: #ffffff;
+  border-radius: 0.75rem;
+  overflow: hidden;
+  box-shadow: 0 1px 3px 0 rgb(0 0 0 / 0.1);
+  border: 1px solid #e2e8f0;
+}
+
+.article-content th {
+  background-color: #f1f5f9;
+  color: #021e40;
+  font-weight: 600;
+  text-align: left;
+  padding: 0.75rem 1rem;
+  border-bottom: 1px solid #cbd5e1;
+}
+
+.article-content td {
+  padding: 0.75rem 1rem;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.article-content tr:hover td {
+  background-color: #f8fafc;
+}
+
+.article-content blockquote {
+  border-left: 4px solid #28897d;
+  background-color: #f0fdf4;
+  padding: 1rem 1.25rem;
+  margin: 1.5rem 0;
+  border-radius: 0 0.5rem 0.5rem 0;
+  color: #166534;
+  font-style: italic;
+}
+
+.article-content img {
+  border-radius: 0.75rem;
+  box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1);
+  margin: 1.75rem auto;
+  max-width: 100%;
+  height: auto;
+}
+
+.article-content strong {
+  color: #0f172a;
+  font-weight: 600;
+}
+
+/* ==========================================================================
+   Elementor Accordion / FAQ styling for blog posts
+   Fixes oversized + and - icons and styles the FAQ items cleanly
+   ========================================================================== */
+
+/* Container */
+.article-content .elementor-widget-accordion,
+.article-content .elementor-accordion {
+  margin: 1.75rem 0 2rem 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+/* Accordion Item Card */
+.article-content .elementor-accordion-item {
+  border: 1px solid #e2e8f0;
+  border-radius: 0.75rem;
+  background-color: #ffffff;
+  overflow: hidden;
+  box-shadow: 0 1px 2px 0 rgb(0 0 0 / 0.04);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.article-content .elementor-accordion-item:hover {
+  border-color: #cbd5e1;
+  box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.05);
+}
+
+/* Accordion Header / Tab Title */
+.article-content .elementor-tab-title {
+  display: flex !important;
+  align-items: center !important;
+  gap: 0.875rem !important;
+  padding: 1rem 1.25rem !important;
+  background-color: #f8fafc;
+  cursor: pointer;
+  user-select: none;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  color: #0f172a;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.article-content .elementor-tab-title:hover {
+  background-color: #f1f5f9;
+  color: #28897d;
+}
+
+.article-content .elementor-tab-title.elementor-active,
+.article-content .elementor-tab-title[aria-expanded="true"] {
+  background-color: #f0fdfa;
+  color: #021e40;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+/* Accordion Title Link/Text */
+.article-content .elementor-accordion-title {
+  color: inherit !important;
+  text-decoration: none !important;
+  font-size: 0.9375rem !important;
+  font-weight: 600 !important;
+  line-height: 1.45 !important;
+  flex: 1 1 auto;
+}
+
+/* Accordion Icon Container */
+.article-content .elementor-accordion-icon {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 26px !important;
+  height: 26px !important;
+  min-width: 26px !important;
+  min-height: 26px !important;
+  max-width: 26px !important;
+  max-height: 26px !important;
+  border-radius: 6px !important;
+  background-color: #e2e8f0;
+  color: #475569;
+  flex-shrink: 0 !important;
+  transition: all 0.2s ease;
+}
+
+.article-content .elementor-tab-title:hover .elementor-accordion-icon {
+  background-color: #cbd5e1;
+  color: #0f172a;
+}
+
+.article-content .elementor-tab-title.elementor-active .elementor-accordion-icon,
+.article-content .elementor-tab-title[aria-expanded="true"] .elementor-accordion-icon {
+  background-color: #28897d;
+  color: #ffffff;
+}
+
+/* Strict SVG sizing to completely eliminate giant + and - SVGs */
+.article-content .elementor-accordion-icon svg,
+.article-content svg.e-font-icon-svg,
+.article-content svg.e-fas-plus,
+.article-content svg.e-fas-minus,
+svg.e-font-icon-svg {
+  width: 12px !important;
+  height: 12px !important;
+  min-width: 12px !important;
+  min-height: 12px !important;
+  max-width: 12px !important;
+  max-height: 12px !important;
+  display: block !important;
+  fill: currentColor !important;
+}
+
+/* Accordion Icon states: Closed (+) vs Opened (-) */
+.article-content .elementor-accordion-icon-closed {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+}
+
+.article-content .elementor-accordion-icon-opened {
+  display: none !important;
+}
+
+/* When expanded: Hide + icon, Show - icon */
+.article-content .elementor-tab-title.elementor-active .elementor-accordion-icon-closed,
+.article-content .elementor-tab-title[aria-expanded="true"] .elementor-accordion-icon-closed {
+  display: none !important;
+}
+
+.article-content .elementor-tab-title.elementor-active .elementor-accordion-icon-opened,
+.article-content .elementor-tab-title[aria-expanded="true"] .elementor-accordion-icon-opened {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+}
+
+/* Accordion Body / Content */
+.article-content .elementor-tab-content {
+  display: none;
+  padding: 1.25rem 1.5rem;
+  background-color: #ffffff;
+  color: #334155;
+  font-size: 0.9375rem;
+  line-height: 1.7;
+}
+
+.article-content .elementor-tab-content.elementor-active,
+.article-content .elementor-tab-content[aria-hidden="false"],
+.article-content .elementor-tab-content.is-open {
+  display: block !important;
+  animation: accordionFadeIn 0.2s ease-out;
+}
+
+@keyframes accordionFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.article-content .elementor-tab-content p:last-child {
+  margin-bottom: 0;
+}
+
+/* Table of Contents (ez-toc) clean styling */
+.article-content #ez-toc-container {
+  background-color: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 0.75rem;
+  padding: 1.25rem 1.5rem;
+  margin: 1.5rem 0 2rem 0;
+  max-width: 100%;
+}
+
+.article-content .ez-toc-title-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 0.75rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.article-content .ez-toc-title {
+  font-size: 1rem !important;
+  font-weight: 700 !important;
+  color: #021e40 !important;
+  margin: 0 !important;
+}
+
+.article-content .ez-toc-list {
+  padding-left: 1.25rem !important;
+  margin-bottom: 0 !important;
+  font-size: 0.875rem !important;
+  line-height: 1.6 !important;
+}
+
+.article-content .ez-toc-list li {
+  margin-bottom: 0.35rem !important;
+}
+
+.article-content .ez-toc-link {
+  color: #28897d !important;
+  text-decoration: none !important;
+  transition: color 0.15s ease;
+}
+
+.article-content .ez-toc-link:hover {
+  text-decoration: underline !important;
+  color: #206f65 !important;
+}
+

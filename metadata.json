@@ -1,0 +1,6 @@
+{
+  "name": "UKMLA Question Bank",
+  "description": "Pass your UK Medical Licensing Assessment with the Best UKMLA Question Bank. Practice top UKMLA exam questions & MCQs from past exams to boost your score.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
